@@ -1,0 +1,10 @@
+langchain 
+langchain-community 
+langchain-ollama
+langgraph 
+langchain-chroma 
+chromadb
+ragas 
+datasets
+langchain-mcp-adapters
+pypdf
